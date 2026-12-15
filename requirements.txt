@@ -1,0 +1,8 @@
+# Packages needed to run court_decision_information_extraction.ipynb
+# Install with:  pip install -r requirements.txt
+pandas
+numpy
+scikit-learn
+matplotlib
+gensim
+tensorflow

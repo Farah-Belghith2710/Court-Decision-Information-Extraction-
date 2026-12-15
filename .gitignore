@@ -1,0 +1,13 @@
+# the dataset: its readme says "Do not re-distribute"
+legal+case+reports/
+data/
+data.zip
+
+# python environment and notebook temporary files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# keys and secrets
+.env
+*.key
